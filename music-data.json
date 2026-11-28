@@ -129,6 +129,65 @@
     ]
   },
   {
+    "artist": "Aiden",
+    "albums": [
+      {
+        "title": "Our Gangs Dark Oath (2006)",
+        "year": 2006,
+        "genres": [
+          "other"
+        ],
+        "cover": "music/Aiden/Our Gangs Dark Oath (2006)/cover.png",
+        "tracks": [
+          {
+            "title": "01. Our Gang's Dark Oath",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/01. Our Gang's Dark Oath.mp3"
+          },
+          {
+            "title": "02. The Dawn Breaking Tide",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/02. The Dawn Breaking Tide.mp3"
+          },
+          {
+            "title": "03. I Set My Friends On Fire",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/03. I Set My Friends On Fire.mp3"
+          },
+          {
+            "title": "04. Pledge Resistance",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/04. Pledge Resistance.mp3"
+          },
+          {
+            "title": "05. Bridge Of Reason, Shore Of Faith",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/05. Bridge Of Reason, Shore Of Faith.mp3"
+          },
+          {
+            "title": "06. Life I Left Behind",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/06. Life I Left Behind.mp3"
+          },
+          {
+            "title": "07. Looking Glass Eyes",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/07. Looking Glass Eyes.mp3"
+          },
+          {
+            "title": "08. Fifteen",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/08. Fifteen.mp3"
+          },
+          {
+            "title": "09. Kid Becomes The Dream",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/09. Kid Becomes The Dream.mp3"
+          },
+          {
+            "title": "10. Cold December",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/10. Cold December.mp3"
+          },
+          {
+            "title": "11. World By Storm",
+            "file": "music/Aiden/Our Gangs Dark Oath (2006)/11. World By Storm.mp3"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "artist": "C418",
     "albums": [
       {
@@ -237,6 +296,76 @@
           {
             "title": "24. Droopy Likes Your Face",
             "file": "music/C418/Minecraft - Volume Alpha (2011)/24. Droopy Likes Your Face.mp3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "artist": "Chiodos",
+    "albums": [
+      {
+        "title": "All's Well That Ends Well (2005)",
+        "year": 2005,
+        "genres": [
+          "post-hardcore",
+          "emo",
+          "screamo",
+          "progressive rock"
+        ],
+        "cover": "music/Chiodos/All's Well That Ends Well (2005)/cover.png",
+        "tracks": [
+          {
+            "title": "01. Prelude",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/01. Prelude.mp3"
+          },
+          {
+            "title": "02. All Nereids Beware",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/02. All Nereids Beware.mp3"
+          },
+          {
+            "title": "03. One Day Women Will All Become Monsters",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/03. One Day Women Will All Become Monsters.mp3"
+          },
+          {
+            "title": "04. Expired In Goreville",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/04. Expired In Goreville.mp3"
+          },
+          {
+            "title": "05. Baby, You Wouldn't Last A Minute On The Creek",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/05. Baby, You Wouldn't Last A Minute On The Creek.mp3"
+          },
+          {
+            "title": "06. The Words 'Best Friend' Become Redefined",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/06. The Words 'Best Friend' Become Redefined.mp3"
+          },
+          {
+            "title": "07. Interlude Pt. 1",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/07. Interlude Pt. 1.mp3"
+          },
+          {
+            "title": "08. There's No Penguins In Alaska",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/08. There's No Penguins In Alaska.mp3"
+          },
+          {
+            "title": "09. Interlude Pt. 2",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/09. Interlude Pt. 2.mp3"
+          },
+          {
+            "title": "10. We're Gonna Have Us A Champagne Jam",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/10. We're Gonna Have Us A Champagne Jam.mp3"
+          },
+          {
+            "title": "11. No Hardcore Dancing In the Living Room",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/11. No Hardcore Dancing In the Living Room.mp3"
+          },
+          {
+            "title": "12. Who's Sandie Jenkins",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/12. Who's Sandie Jenkins.mp3"
+          },
+          {
+            "title": "13. To Trixie And Reptile, Thanks For Everything",
+            "file": "music/Chiodos/All's Well That Ends Well (2005)/13. To Trixie And Reptile, Thanks For Everything.mp3"
           }
         ]
       }
@@ -2004,6 +2133,28 @@
         ]
       },
       {
+        "title": "The Black Parade The B-Sides (2006)",
+        "year": 2006,
+        "genres": [
+          "other"
+        ],
+        "cover": "music/My Chemical Romance/The Black Parade The B-Sides (2006)/cover.png",
+        "tracks": [
+          {
+            "title": "01. My Way Home Is Through You",
+            "file": "music/My Chemical Romance/The Black Parade The B-Sides (2006)/01. My Way Home Is Through You.mp3"
+          },
+          {
+            "title": "02. Kill All Your Friends",
+            "file": "music/My Chemical Romance/The Black Parade The B-Sides (2006)/02. Kill All Your Friends.mp3"
+          },
+          {
+            "title": "03. Heaven Help Us",
+            "file": "music/My Chemical Romance/The Black Parade The B-Sides (2006)/03. Heaven Help Us.mp3"
+          }
+        ]
+      },
+      {
         "title": "Three Cheers for Sweet Revenge (2004)",
         "year": 2004,
         "genres": [
@@ -3715,6 +3866,120 @@
   {
     "artist": "The Used",
     "albums": [
+      {
+        "title": "In Love and Death (2004)",
+        "year": 2004,
+        "genres": [
+          "post-hardcore",
+          "emo",
+          "alternative rock",
+          "screamo"
+        ],
+        "cover": "music/The Used/In Love and Death (2004)/cover.png",
+        "tracks": [
+          {
+            "title": "01. Take It Away",
+            "file": "music/The Used/In Love and Death (2004)/01. Take It Away.mp3"
+          },
+          {
+            "title": "02. I Caught Fire",
+            "file": "music/The Used/In Love and Death (2004)/02. I Caught Fire.mp3"
+          },
+          {
+            "title": "04. All That I've Got",
+            "file": "music/The Used/In Love and Death (2004)/04. All That I've Got.mp3"
+          },
+          {
+            "title": "05. Cut up Angels",
+            "file": "music/The Used/In Love and Death (2004)/05. Cut up Angels.mp3"
+          },
+          {
+            "title": "06. Listening",
+            "file": "music/The Used/In Love and Death (2004)/06. Listening.mp3"
+          },
+          {
+            "title": "07. Yesterday's Feelings",
+            "file": "music/The Used/In Love and Death (2004)/07. Yesterday's Feelings.mp3"
+          },
+          {
+            "title": "08. Light With a Sharpened Edge",
+            "file": "music/The Used/In Love and Death (2004)/08. Light With a Sharpened Edge.mp3"
+          },
+          {
+            "title": "09. Sound Effects and Overdramatics",
+            "file": "music/The Used/In Love and Death (2004)/09. Sound Effects and Overdramatics.mp3"
+          },
+          {
+            "title": "10. Hard to Say",
+            "file": "music/The Used/In Love and Death (2004)/10. Hard to Say.mp3"
+          },
+          {
+            "title": "11. Lunacy Fringe",
+            "file": "music/The Used/In Love and Death (2004)/11. Lunacy Fringe.mp3"
+          },
+          {
+            "title": "12. I'm a Fake",
+            "file": "music/The Used/In Love and Death (2004)/12. I'm a Fake.mp3"
+          }
+        ]
+      },
+      {
+        "title": "Lies for the Liars (2007)",
+        "year": 2007,
+        "genres": [
+          "alternative rock",
+          "post-hardcore",
+          "emo",
+          "pop punk"
+        ],
+        "cover": "music/The Used/Lies for the Liars (2007)/cover.png",
+        "tracks": [
+          {
+            "title": "01. The Ripper",
+            "file": "music/The Used/Lies for the Liars (2007)/01. The Ripper.mp3"
+          },
+          {
+            "title": "02. Pretty Handsome Awkward",
+            "file": "music/The Used/Lies for the Liars (2007)/02. Pretty Handsome Awkward.mp3"
+          },
+          {
+            "title": "03. The Bird and the Worm",
+            "file": "music/The Used/Lies for the Liars (2007)/03. The Bird and the Worm.mp3"
+          },
+          {
+            "title": "04. Earthquake",
+            "file": "music/The Used/Lies for the Liars (2007)/04. Earthquake.mp3"
+          },
+          {
+            "title": "05. Hospital",
+            "file": "music/The Used/Lies for the Liars (2007)/05. Hospital.mp3"
+          },
+          {
+            "title": "06. Paralyzed",
+            "file": "music/The Used/Lies for the Liars (2007)/06. Paralyzed.mp3"
+          },
+          {
+            "title": "07. With Me Tonight",
+            "file": "music/The Used/Lies for the Liars (2007)/07. With Me Tonight.mp3"
+          },
+          {
+            "title": "08. Wake the Dead",
+            "file": "music/The Used/Lies for the Liars (2007)/08. Wake the Dead.mp3"
+          },
+          {
+            "title": "09. Find a Way",
+            "file": "music/The Used/Lies for the Liars (2007)/09. Find a Way.mp3"
+          },
+          {
+            "title": "10. Liar Liar (Burn in Hell)",
+            "file": "music/The Used/Lies for the Liars (2007)/10. Liar Liar (Burn in Hell).mp3"
+          },
+          {
+            "title": "11. Smother Me",
+            "file": "music/The Used/Lies for the Liars (2007)/11. Smother Me.mp3"
+          }
+        ]
+      },
       {
         "title": "The Used (2002)",
         "year": 2002,
