@@ -3,7 +3,7 @@
     "images/frank.png"
 ];
 
-const idleTime = 60 * 1000;
+const idleTime = 2 * 60 * 1000;
 
 let idleTimer = null;
 let currentImage = -1;
