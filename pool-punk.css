@@ -1,0 +1,506 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden; /* убираем скролл всей страницы, скроллится только колонка */
+}
+
+@font-face {
+    font-family: 'Julee';
+    src: url('fonts/Julee-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.horizontal-layout {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-image: url('images/pool/5366311b8913473ed90e1a8441805155.jpg');
+    background-repeat: repeat;
+    background-size: 300px;
+}
+
+/* Первая текстура: обрезана по диагонали */
+.pane-one {
+    position: relative;
+    z-index: 2;
+    width: 80vw;
+    min-height: 100vh;
+    background-image: url('images/pool/6f160f3e57b5b403db28afba7122c513.jpg');
+    background-repeat: repeat;
+    background-size: 400px;
+    padding: 32px;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 10vh) 100%, 0 100%);
+}
+
+/* Вторая секция */
+.pane-two {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    width: 28vw;
+    min-height: 100vh;
+    padding: 32px;
+    text-align: right;
+}
+
+/* Слой коллажа поверх обеих текстур */
+.collage-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.collage-item {
+    --x: 10vw;
+    --y: 10vh;
+    --size: 220px;
+    --rot: 0deg;
+    --scale: 1;
+    --anim: none;
+
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: var(--size);
+    height: auto;
+    pointer-events: auto;
+    transform: rotate(var(--rot)) scale(var(--scale));
+    transform-origin: center center;
+    animation: var(--anim);
+    transition: transform 0.3s ease;
+}
+
+.item-1 {
+    --x: 12vw;
+    --y: 14vh;
+    --size: 240px;
+    --rot: -8deg;
+    --anim: float-slow 5s ease-in-out infinite;
+    z-index: 11;
+}
+
+.item-2 {
+    --x: 72vw;
+    --y: 42vh;
+    --size: 260px;
+    --rot: 12deg;
+    --anim: tilt-wobble 4s ease-in-out infinite;
+    z-index: 12;
+}
+
+.item-3 {
+    --x: 30vw;
+    --y: 50vh;
+    --size: 260px;
+    --rot: 16deg;
+    --anim: float-slow 4s ease-in-out infinite;
+    z-index: 12;
+}
+
+.item-4 {
+    --x: 50vw;
+    --y: 50vh;
+    --size: 460px;
+    --rot: 1deg;
+    --anim: tilt-wobble 6s ease-in-out infinite, glitch 2.8s steps(1, end) infinite;
+    z-index: 13;
+}
+
+.item-5 {
+    --x: 66vw;
+    --y: 24vh;
+    --size: 360px;
+    --rot: -8deg;
+    --anim: spin-item 14s linear infinite, soft-glitch 4s steps(1, end) infinite;
+    z-index: 10;
+}
+
+/* Плавное вращение с учётом стартового угла --rot и масштаба --scale */
+@keyframes spin-item {
+    from {
+        transform: rotate(var(--rot)) scale(var(--scale));
+    }
+    to {
+        transform: rotate(calc(var(--rot) + 360deg)) scale(var(--scale));
+    }
+}
+
+/* Лёгкие глитчи: только тонкие цветовые вспышки и лёгкий фильтр, чтобы не ломать вращение */
+@keyframes soft-glitch {
+    0%, 88%, 100% {
+        filter: none;
+    }
+    19% {
+        filter: contrast(140%) drop-shadow(2px 0 rgba(255, 0, 110, 0.7)) drop-shadow(-2px 0 rgba(0, 245, 212, 0.6));
+    }
+    21% {
+        filter: hue-rotate(20deg) contrast(115%) drop-shadow(-2px 0 rgba(255, 0, 110, 0.4)) drop-shadow(2px 0 rgba(0, 245, 212, 0.4));
+    }
+    26% {
+        filter: brightness(108%) contrast(118%);
+    }
+    89% {
+        filter: contrast(150%) drop-shadow(2px 0 rgba(255, 0, 110, 0.6)) drop-shadow(-2px 0 rgba(0, 245, 212, 0.45));
+    }
+    91% {
+        filter: hue-rotate(20deg) contrast(115%) drop-shadow(-2px 0 rgba(255, 0, 110, 0.4)) drop-shadow(2px 0 rgba(0, 245, 212, 0.4));
+    }
+    93% {
+        filter: brightness(108%) contrast(118%);
+    }
+}
+
+.item-6 {
+    --x: 0vw;
+    --y: 10vh;
+    --size: 600px;
+    --rot: 0deg;
+    --anim: float-slow 5s ease-in-out infinite;
+    z-index: 16;
+}
+
+.item-7 {
+    --x: 75vw;
+    --y: -20vh;
+    --size: 440px;
+    --rot: -10deg;
+    --anim: glitch 3s ease-in-out infinite;
+    z-index: 10;
+}
+
+.collage-item:hover {
+    --scale: 1.06;
+    z-index: 20;
+}
+
+/* Пропорционально уменьшенная наклонённая колонка */
+.punk-scroll-column {
+    position: fixed;
+    top: -15vh;
+    left: 42vw;
+    z-index: 25;
+    width: min(520px, 43vw);
+    height: 130vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 18vh 20px 18vh;
+    transform: rotate(-10deg);
+    transform-origin: center center;
+    scrollbar-width: thin;
+    scrollbar-color: #ff006e rgba(0, 0, 0, 0.7);
+}
+
+.punk-scroll-column::-webkit-scrollbar {
+    width: 6px;
+}
+
+.punk-scroll-column::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.punk-scroll-column::-webkit-scrollbar-thumb {
+    background: #ff006e;
+    border: 1px solid #00f5d4;
+}
+
+#music-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.punk-artist-block {
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+.punk-artist-title {
+    font-family: "Julee", monospace;
+    font-size: 20px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #ffe600;
+    background: rgba(9, 8, 12, 0.88);
+    display: inline-block;
+    align-self: flex-start;
+    padding: 5px 11px;
+    border: 2px solid #ff006e;
+    box-shadow: 3px 3px 0px #00f5d4;
+    text-shadow: 1.5px 1.5px 0px #ff006e;
+    margin-bottom: 10px;
+}
+
+.punk-album-card {
+    display: block;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin-bottom: 16px;
+}
+
+.punk-album-card:last-child {
+    margin-bottom: 0;
+}
+
+/* Полностью скрываем обложку альбома и крутящийся диск */
+.punk-art-box,
+.punk-cover,
+.punk-disk {
+    display: none !important;
+}
+
+.punk-album-body {
+    width: 100%;
+    margin-left: 0;
+}
+
+.punk-album-title {
+    font-family: "Julee", monospace;
+    font-size: 14px;
+    font-weight: 800;
+    color: #00f5d4;
+    background: rgba(9, 8, 12, 0.85);
+    display: inline-block;
+    padding: 3px 8px;
+    border-left: 3px solid #ff006e;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.punk-album-year {
+    color: #ff006e;
+    font-size: 11px;
+}
+
+/* Список треков */
+.punk-tracks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    max-height: none;
+    width: 100%;
+    padding-right: 4px;
+}
+
+.punk-track-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 40px;
+    padding: 7px 11px;
+    background: rgba(9, 8, 12, 0.94);
+    border: 1.5px solid #ff006e;
+    box-shadow: 3px 3px 0px rgba(0, 245, 212, 0.65);
+    transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+}
+
+.punk-track-row:hover {
+    transform: translate(-2px, -2px);
+    border-color: #ffe600;
+    background: #17111e;
+}
+
+.punk-track-title {
+    font-family: "Julee", monospace;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex: 1;
+    min-width: 0;
+}
+
+.punk-player-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 150px;
+    flex-shrink: 0;
+}
+
+.punk-play-btn {
+    background: #ff006e;
+    color: #ffffff;
+    border: 1.5px solid #ffe600;
+    font-family: "Julee", monospace;
+    font-size: 10px;
+    font-weight: 900;
+    width: 26px;
+    height: 26px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.punk-play-btn:hover {
+    background: #ffe600;
+    color: #000000;
+    border-color: #00f5d4;
+}
+
+.punk-controls-box {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 1;
+}
+
+.punk-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 5px;
+    background: #2b2235;
+    border: 1px solid #00f5d4;
+    cursor: pointer;
+}
+
+.punk-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 8px;
+    height: 11px;
+    background: #ffe600;
+    border: 1px solid #ff006e;
+    cursor: pointer;
+}
+
+.punk-slider::-moz-range-thumb {
+    width: 8px;
+    height: 11px;
+    background: #ffe600;
+    border: 1px solid #ff006e;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.punk-time {
+    font-family: "Julee", monospace;
+    font-size: 9px;
+    color: #00f5d4;
+    text-align: right;
+}
+
+.punk-empty {
+    font-family: "Julee", monospace;
+    font-size: 14px;
+    color: #ffe600;
+    background: rgba(0, 0, 0, 0.85);
+    border: 1.5px solid #ff006e;
+    padding: 12px;
+}
+
+@keyframes float-slow {
+    0%, 100% {
+        transform: rotate(var(--rot)) scale(var(--scale)) translateY(0px);
+    }
+    50% {
+        transform: rotate(var(--rot)) scale(var(--scale)) translateY(-16px);
+    }
+}
+
+@keyframes tilt-wobble {
+    0%, 100% {
+        transform: rotate(calc(var(--rot) - 3deg)) scale(var(--scale));
+    }
+    50% {
+        transform: rotate(calc(var(--rot) + 2deg)) scale(var(--scale));
+    }
+}
+
+@keyframes glitch {
+    0%, 84%, 100% {
+        transform: rotate(var(--rot)) scale(var(--scale)) translate(0, 0);
+        filter: none;
+    }
+    18% {
+        transform: rotate(calc(var(--rot) + 2deg)) scale(var(--scale)) translate(-18px, 8px);
+        filter: contrast(160%) saturate(150%) drop-shadow(4px 0 rgba(255, 0, 80, 0.75)) drop-shadow(-4px 0 rgba(0, 220, 255, 0.75));
+    }
+    22% {
+        transform: rotate(calc(var(--rot) - 3deg)) scale(var(--scale)) translate(20px, -8px);
+        filter: hue-rotate(45deg) contrast(140%) drop-shadow(-5px 0 rgba(255, 0, 80, 0.75)) drop-shadow(5px 0 rgba(0, 220, 255, 0.75));
+    }
+    24% {
+        transform: rotate(var(--rot)) scale(var(--scale)) translate(-8px, -2px);
+        filter: invert(12%) contrast(150%);
+    }
+    25% {
+        transform: rotate(calc(var(--rot) + 1deg)) scale(var(--scale)) translate(7px, 40px);
+        filter: drop-shadow(3px 0 rgba(255, 0, 80, 0.65)) drop-shadow(-3px 0 rgba(0, 220, 255, 0.65));
+    }
+    85% {
+        transform: rotate(calc(var(--rot) + 2deg)) scale(var(--scale)) translate(-9px, 4px);
+        filter: contrast(160%) saturate(150%) drop-shadow(4px 0 rgba(255, 0, 80, 0.75)) drop-shadow(-4px 0 rgba(0, 220, 255, 0.75));
+    }
+    87% {
+        transform: rotate(calc(var(--rot) - 3deg)) scale(var(--scale)) translate(9px, -4px);
+        filter: hue-rotate(45deg) contrast(140%) drop-shadow(-5px 0 rgba(255, 0, 80, 0.75)) drop-shadow(5px 0 rgba(0, 220, 255, 0.75));
+    }
+    89% {
+        transform: rotate(var(--rot)) scale(var(--scale)) translate(-6px, -2px);
+        filter: invert(12%) contrast(150%);
+    }
+    91% {
+        transform: rotate(calc(var(--rot) + 1deg)) scale(var(--scale)) translate(7px, 5px);
+        filter: drop-shadow(3px 0 rgba(255, 0, 80, 0.65)) drop-shadow(-3px 0 rgba(0, 220, 255, 0.65));
+    }
+}
+
+.punk-text {
+    position: fixed;
+    top: 9vh;
+    left: 4vw;
+    z-index: 30; /* выше коллажа (10) и колонки с треками (25) */
+    font-family: "Courier New", Courier, monospace;
+    font-size: clamp(32px, 3.6vw, 54px);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1.05;
+    transform: rotate(-7deg); /* лёгкий наклон */
+    transform-origin: left top;
+    pointer-events: none; /* не мешает кликам по элементам ниже */
+    animation: punk-color-shift 3.5s linear infinite;
+}
+
+@keyframes punk-color-shift {
+    0% {
+        color: #ff006e;
+        text-shadow: 3px 3px 0px #00f5d4, -2px -2px 0px #000000;
+    }
+    25% {
+        color: #ffe600;
+        text-shadow: 3px 3px 0px #ff006e, -2px -2px 0px #000000;
+    }
+    50% {
+        color: #00f5d4;
+        text-shadow: 3px 3px 0px #ff006e, -2px -2px 0px #000000;
+    }
+    75% {
+        color: #ff4d00;
+        text-shadow: 3px 3px 0px #ffe600, -2px -2px 0px #000000;
+    }
+    100% {
+        color: #ff006e;
+        text-shadow: 3px 3px 0px #00f5d4, -2px -2px 0px #000000;
+    }
+}
