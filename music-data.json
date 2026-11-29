@@ -2536,6 +2536,41 @@
     ]
   },
   {
+    "artist": "Pool Scum",
+    "albums": [
+      {
+        "title": "Pool Scum (2026)",
+        "year": 2026,
+        "genres": [
+          "other"
+        ],
+        "cover": "music/Pool Scum/Pool Scum (2026)/cover.png",
+        "tracks": [
+          {
+            "title": "01. Intro",
+            "file": "music/Pool Scum/Pool Scum (2026)/01. Intro.mp3"
+          },
+          {
+            "title": "02. Doomsday (feat. Ant $)",
+            "file": "music/Pool Scum/Pool Scum (2026)/02. Doomsday (feat. Ant $).mp3"
+          },
+          {
+            "title": "03. Die Hard",
+            "file": "music/Pool Scum/Pool Scum (2026)/03. Die Hard.mp3"
+          },
+          {
+            "title": "04. You Left Your Brothers",
+            "file": "music/Pool Scum/Pool Scum (2026)/04. You Left Your Brothers.mp3"
+          },
+          {
+            "title": "05. Pride (Times Are Changing)",
+            "file": "music/Pool Scum/Pool Scum (2026)/05. Pride (Times Are Changing).mp3"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "artist": "Pornofilmy",
     "albums": [
       {
