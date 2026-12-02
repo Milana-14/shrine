@@ -1,5 +1,4 @@
-﻿
-name: Auto Update Music Hierarchy
+﻿name: Auto Update Music Hierarchy
 
 on:
   push:
@@ -35,8 +34,19 @@ jobs:
           const genresRegistryPath = "./album-genres.json";
           const musicList = [];
 
+          // Normalize keys for resilient matching (ignores apostrophes, colons, extra spaces, etc.)
+          function normalizeKey(str) {
+              return String(str)
+                  .toLowerCase()
+                  .replace(/['’`´]/g, "")
+                  .replace(/[:\-–—_.,!?()[\]&]/g, " ")
+                  .replace(/\s+/g, " ")
+                  .trim();
+          }
+
           // Load album genres registry
           let albumGenresRegistry = {};
+          const normalizedRegistry = new Map();
 
           if (fs.existsSync(genresRegistryPath)) {
               try {
@@ -50,6 +60,10 @@ jobs:
                   }
 
                   albumGenresRegistry = parsed;
+
+                  for (const [key, val] of Object.entries(parsed)) {
+                      normalizedRegistry.set(normalizeKey(key), val);
+                  }
 
                   console.log(
                       `Loaded ${Object.keys(albumGenresRegistry).length} album genre entries.`
@@ -145,6 +159,9 @@ jobs:
 
                       const genreFilePath = path.join(albumPath, "genre.txt");
                       const registryKey = `${entry.name}/${album}`;
+                      const matchedGenres =
+                          albumGenresRegistry[registryKey] ||
+                          normalizedRegistry.get(normalizeKey(registryKey));
 
                       // Priority 1: genre.txt
                       if (fs.existsSync(genreFilePath)) {
@@ -166,11 +183,9 @@ jobs:
                           }
                       }
 
-                      // Priority 2: album-genres.json
-                      else if (
-                          Array.isArray(albumGenresRegistry[registryKey])
-                      ) {
-                          const normalized = albumGenresRegistry[registryKey]
+                      // Priority 2: album-genres.json (exact or normalized match)
+                      else if (Array.isArray(matchedGenres)) {
+                          const normalized = matchedGenres
                               .map(g => String(g).trim().toLowerCase())
                               .filter(Boolean);
 
@@ -182,6 +197,7 @@ jobs:
                               otherCount++;
                           }
                       } else {
+                          console.log(`⚠️ Unmatched album (fell back to other): "${registryKey}"`);
                           otherCount++;
                       }
 

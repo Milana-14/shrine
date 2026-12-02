@@ -178,7 +178,7 @@ html, body {
     z-index: 10;
 }
 
-.collage-item:hover {
+.pool-link:hover {
     --scale: 1.06;
     z-index: 20;
 }
