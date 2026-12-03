@@ -1,8 +1,8 @@
 [
   {
     "artist": "AFI",
-    "image": "music/AFI/artist.jpg",
-    "comment": "Моя любовь со школьных времён, обожаю эту театральную драму и тёмный вайб.",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "DECEMBERUNDERGROUND (2006)",
@@ -133,7 +133,7 @@
   {
     "artist": "Aiden",
     "image": null,
-    "comment": "",
+    "comment": "I randomly discovered 'I set my friends on fire' while looking for more songs resembling MCR's Bullets album. I specifically love Gee's screaming parts and this was the moment I realized that I needed to give screamo a try. I fell in love. The way 'Our Gangs Dark Oath' balances harsh emotions, agony and anguish with lament, wistfulness and solace is ineffable.",
     "albums": [
       {
         "title": "Our Gangs Dark Oath (2006)",
@@ -313,7 +313,7 @@
   {
     "artist": "Chiodos",
     "image": null,
-    "comment": "",
+    "comment": "The first time I was like 'Woow, this reminds me of Enter Shikari's first album!'. I adore the contrast between Rou (Enter Shikari's vocalist) heavy vocals and his pure, angelic and innocent singing, but here I feel like the 'angelic' vocals are TOO high and childish for me. Craig (Chiodos' frontman) doesn't exactly look like a 13 old boy and this is the problem. The two simply don't match for me. There are some really good songs, though.",
     "albums": [
       {
         "title": "All's Well That Ends Well (2005)",
@@ -385,7 +385,7 @@
   {
     "artist": "Enter Shikari",
     "image": null,
-    "comment": "",
+    "comment": "I experience a peculiar kind of hiraeth while listening to 'Take to the skies'. The wistfulness of a life I was born too late to know... and it's not just about windows XP. It's the ephemeral feeling of belonging somewhere I've never been. And I feel like I will never find it. It's gone forever. Like the kind of things that were wonderful while they lasted but will never happen again. 'Home could be anywhere when I am holding you' is the part that fills me with hope and despair at the same time.",
     "albums": [
       {
         "title": "Common Dreads (2009)",
@@ -848,8 +848,8 @@
   },
   {
     "artist": "Kino",
-    "image": "images/stickers/kino-vibe.jpg",
-    "comment": "Когда хочется тишины, но чтобы внутри всё звенело.",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Звезда по имени Солнце (1989)",
