@@ -21,7 +21,7 @@ body {
 
 .main-wrapper {
     position: relative;
-    max-width: 1080px;
+    max-width: 1040px;
     margin: 0 auto;
     border: 2px solid #970a5f;
     background-color: #141414;
@@ -64,13 +64,14 @@ marquee {
 }
 
 .sidebar {
-    width: 280px;
+    width: 244px;
     flex-shrink: 0;
 }
 
 .main-content {
     flex-grow: 1;
-    padding: 20px;
+    padding: 10px;
+    margin-left: -10px;
 }
 
 .nav-links {
@@ -440,7 +441,7 @@ marquee {
 .floating-sticker_4 {
     position: absolute;
     top: 280px;
-    left: 60px;
+    left: 70px;
     width: 360px;
     z-index: 100;
     pointer-events: auto;
@@ -780,10 +781,6 @@ img, iframe {
 
     .sidebar {
         width: 100%;
-    }
-
-    .main-content {
-        padding: 10px;
     }
 
     .hobbies-columns {
