@@ -238,7 +238,7 @@ function renderMusicData() {
 
             let artistSection = document.createElement('div');
             artistSection.className = 'box';
-            artistSection.innerHTML = `<h2 style="color: #ff4d9d;">★ ${artistObj.artist}</h2>`;
+            artistSection.innerHTML = renderArtistHeader(artistObj);
 
             filteredAlbums.forEach(album => {
                 let albumDiv = document.createElement('div');
@@ -313,7 +313,7 @@ function renderMusicData() {
 
             let artistSection = document.createElement('div');
             artistSection.className = 'box';
-            artistSection.innerHTML = `<h2 style="color: #ff4d9d;">★ ${artistObj.artist}</h2>`;
+            artistSection.innerHTML = renderArtistHeader(artistObj);
 
             let shelfContainer = document.createElement('div');
             shelfContainer.className = 'shelf-container';
