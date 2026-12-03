@@ -1,6 +1,8 @@
 [
   {
     "artist": "AFI",
+    "image": "music/AFI/artist.jpg",
+    "comment": "Моя любовь со школьных времён, обожаю эту театральную драму и тёмный вайб.",
     "albums": [
       {
         "title": "DECEMBERUNDERGROUND (2006)",
@@ -130,6 +132,8 @@
   },
   {
     "artist": "Aiden",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Our Gangs Dark Oath (2006)",
@@ -192,6 +196,8 @@
   },
   {
     "artist": "C418",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Minecraft - Volume Alpha (2011)",
@@ -306,6 +312,8 @@
   },
   {
     "artist": "Chiodos",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "All's Well That Ends Well (2005)",
@@ -376,6 +384,8 @@
   },
   {
     "artist": "Enter Shikari",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Common Dreads (2009)",
@@ -519,6 +529,8 @@
   },
   {
     "artist": "Etta James",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "At Last! (1960)",
@@ -592,6 +604,8 @@
   },
   {
     "artist": "Ghost Brigade",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Until Fear No Longer Defines Us (2011)",
@@ -650,6 +664,8 @@
   },
   {
     "artist": "HIM",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Greatest Love Songs Vol. 666 (1997)",
@@ -769,6 +785,8 @@
   },
   {
     "artist": "Jeff Buckley",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Grace (1994)",
@@ -830,6 +848,8 @@
   },
   {
     "artist": "Kino",
+    "image": "images/stickers/kino-vibe.jpg",
+    "comment": "Когда хочется тишины, но чтобы внутри всё звенело.",
     "albums": [
       {
         "title": "Звезда по имени Солнце (1989)",
@@ -990,6 +1010,8 @@
   },
   {
     "artist": "Limp Bizkit",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Chocolate Starfish And The Hot Dog Flavored Water (2000)",
@@ -1066,6 +1088,8 @@
   },
   {
     "artist": "Linkin Park",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Hybrid Theory (2000)",
@@ -1261,6 +1285,8 @@
   },
   {
     "artist": "Michael Jackson",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Bad (1987)",
@@ -1366,6 +1392,8 @@
   },
   {
     "artist": "Muse",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Absolution (2003)",
@@ -1786,6 +1814,8 @@
   },
   {
     "artist": "My Chemical Romance",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Danger Days - The True Lives of the Fabulous Killjoys (2010)",
@@ -2244,6 +2274,8 @@
   },
   {
     "artist": "NewJeans",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "NewJeans 1st EP 'New Jeans' (2022)",
@@ -2314,6 +2346,8 @@
   },
   {
     "artist": "Nirvana",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "In Utero (1993)",
@@ -2441,6 +2475,8 @@
   },
   {
     "artist": "OLIVIA inspi' REIRA(TRAPNEST)",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "OLIVIA inspi' REIRA(TRAPNEST) (2007)",
@@ -2543,6 +2579,8 @@
   },
   {
     "artist": "Pool Scum",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Pool Scum (2026)",
@@ -2578,6 +2616,8 @@
   },
   {
     "artist": "Pornofilmy",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Это пройдёт (2020)",
@@ -2622,6 +2662,8 @@
   },
   {
     "artist": "Queens of the Stone Age",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Songs For The Deaf (2002)",
@@ -2703,6 +2745,8 @@
   },
   {
     "artist": "Radiohead",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "In Rainbows (2007)",
@@ -2935,6 +2979,8 @@
   },
   {
     "artist": "Slipknot",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "All Hope Is Gone (2008)",
@@ -3253,6 +3299,8 @@
   },
   {
     "artist": "System Of A Down",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Hypnotize (2005)",
@@ -3579,6 +3627,8 @@
   },
   {
     "artist": "Tame Impala",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Currents (2015)",
@@ -3648,6 +3698,8 @@
   },
   {
     "artist": "The Marías",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Submarine (2024)",
@@ -3721,6 +3773,8 @@
   },
   {
     "artist": "The Smiths",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "Hatful of Hollow (1984)",
@@ -3906,6 +3960,8 @@
   },
   {
     "artist": "The Used",
+    "image": null,
+    "comment": "",
     "albums": [
       {
         "title": "In Love and Death (2004)",
