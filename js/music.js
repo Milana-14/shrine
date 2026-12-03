@@ -95,6 +95,67 @@ const GENRE_TO_MOVEMENTS = {
     'other': ['Other']
 };
 
+function escapeHtml(str) {
+    return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+}
+
+function renderArtistHeader(artistObj, side = 'right') {
+    const safeName = escapeHtml(artistObj.artist);
+    const hasComment = Boolean(artistObj.comment && artistObj.comment.trim());
+    const sideClass = side === 'left' ? 'bubble-left' : 'bubble-right';
+
+    const bubbleHtml = hasComment
+        ? `<aside class="artist-side-bubble ${sideClass}" aria-label="Комментарий Милы">
+               <div class="artist-bubble-author">♡ Mila:</div>
+               <div class="artist-bubble-text">${escapeHtml(artistObj.comment)}</div>
+           </aside>`
+        : '';
+
+    return `
+        <h2 style="color: #ff4d9d;">★ ${safeName}</h2>
+        ${bubbleHtml}
+    `;
+}
+
+function adjustSideBubbles() {
+    const bubbles = Array.from(document.querySelectorAll('.artist-side-bubble'));
+
+    if (window.innerWidth <= 1360) {
+        bubbles.forEach(b => {
+            b.style.top = '';
+        });
+        return;
+    }
+
+    let lastRightBottom = -Infinity;
+    let lastLeftBottom = -Infinity;
+
+    bubbles.forEach(bubble => {
+        bubble.style.top = '4px';
+        const isLeft = bubble.classList.contains('bubble-left');
+        const rect = bubble.getBoundingClientRect();
+        const prevBottom = isLeft ? lastLeftBottom : lastRightBottom;
+        const overlap = prevBottom + 12 - rect.top;
+
+        if (overlap > 0) {
+            bubble.style.top = `${4 + overlap}px`;
+        }
+
+        const finalBottom = bubble.getBoundingClientRect().bottom;
+        if (isLeft) {
+            lastLeftBottom = finalBottom;
+        } else {
+            lastRightBottom = finalBottom;
+        }
+    });
+}
+
+window.addEventListener('resize', adjustSideBubbles);
+
 function getAlbumMovements(album) {
     const movements = new Set();
     const genres = (album.genres || ['other']).map(g => String(g).trim().toLowerCase());
@@ -230,15 +291,19 @@ fetch('music-data.json')
 function renderMusicData() {
     const container = document.getElementById('music-container');
     container.innerHTML = '';
+    let visibleArtistIndex = 0;
 
     if (currentView === 'detailed') {
         globalMusicData.forEach(artistObj => {
             const filteredAlbums = getFilteredAlbums(artistObj);
             if (filteredAlbums.length === 0) return;
 
+            const side = visibleArtistIndex % 2 === 0 ? 'right' : 'left';
+            visibleArtistIndex++;
+
             let artistSection = document.createElement('div');
             artistSection.className = 'box';
-            artistSection.innerHTML = renderArtistHeader(artistObj);
+            artistSection.innerHTML = renderArtistHeader(artistObj, side);
 
             filteredAlbums.forEach(album => {
                 let albumDiv = document.createElement('div');
@@ -311,9 +376,12 @@ function renderMusicData() {
             const filteredAlbums = getFilteredAlbums(artistObj);
             if (filteredAlbums.length === 0) return;
 
+            const side = visibleArtistIndex % 2 === 0 ? 'right' : 'left';
+            visibleArtistIndex++;
+
             let artistSection = document.createElement('div');
             artistSection.className = 'box';
-            artistSection.innerHTML = renderArtistHeader(artistObj);
+            artistSection.innerHTML = renderArtistHeader(artistObj, side);
 
             let shelfContainer = document.createElement('div');
             shelfContainer.className = 'shelf-container';
@@ -336,4 +404,6 @@ function renderMusicData() {
             container.appendChild(artistSection);
         });
     }
+
+    adjustSideBubbles();
 }

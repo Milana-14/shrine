@@ -1037,52 +1037,117 @@ img, iframe {
 
 
 
-.artist-header {
-    display: flex;
-    gap: 14px;
-    align-items: flex-start;
-    margin-bottom: 14px;
+body {
+    overflow-x: clip;
 }
 
-.artist-avatar {
-    width: 84px;
-    height: 84px;
-    object-fit: cover;
+.main-wrapper,
+.main-content,
+.box {
+    overflow: visible !important;
+    position: relative;
+}
+
+.artist-side-bubble {
+    position: absolute;
+    top: 4px;
+    width: 210px;
+    padding: 10px 12px;
+    background: #141018;
     border: 2px solid #ff4d9d;
-    box-shadow: 3px 3px 0 #00eaff;
-    flex-shrink: 0;
-}
-
-.artist-meta {
-    flex: 1;
-    min-width: 0;
-}
-
-.artist-comment {
-    margin: 8px 0 0;
-    padding: 8px 12px;
-    background: rgba(255, 77, 157, 0.08);
-    border-left: 3px solid #00eaff;
-    font-size: 14px;
-    line-height: 1.45;
+    box-shadow: 2px 2px 0 #00eaff;
+    color: #f5f5f5;
+    font-size: 12.5px;
+    line-height: 1.4;
     white-space: pre-line;
+    z-index: 20;
 }
 
-.artist-comment-label {
+/* Справа от карточки */
+.artist-side-bubble.bubble-right {
+    left: calc(100% + 16px);
+    right: auto;
+}
+
+.artist-side-bubble.bubble-right::before {
+    content: "";
+    position: absolute;
+    left: -13px;
+    top: 10px;
+    width: 0;
+    height: 0;
+    border-top: 2px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-right: 13px solid #ff4d9d;
+}
+
+.artist-side-bubble.bubble-right::after {
+    content: "";
+    position: absolute;
+    left: -9px;
+    top: 12px;
+    width: 0;
+    height: 0;
+    border-top: 1px solid transparent;
+    border-bottom: 9px solid transparent;
+    border-right: 9px solid #141018;
+}
+
+/* Слева от карточки */
+.artist-side-bubble.bubble-left {
+    right: calc(100% + 16px);
+    left: auto;
+    box-shadow: -4px 4px 0 #00eaff;
+}
+
+.artist-side-bubble.bubble-left::before {
+    content: "";
+    position: absolute;
+    right: -13px;
+    top: 10px;
+    width: 0;
+    height: 0;
+    border-top: 2px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-left: 13px solid #ff4d9d;
+}
+
+.artist-side-bubble.bubble-left::after {
+    content: "";
+    position: absolute;
+    right: -9px;
+    top: 12px;
+    width: 0;
+    height: 0;
+    border-top: 1px solid transparent;
+    border-bottom: 9px solid transparent;
+    border-left: 9px solid #141018;
+}
+
+.artist-bubble-author {
     color: #00eaff;
     font-weight: bold;
-    margin-right: 4px;
+    margin-bottom: 4px;
+    font-size: 12px;
 }
 
-@media (max-width: 560px) {
-    .artist-header {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
+.artist-bubble-text {
+    color: #ffe6f2;
+}
+
+/* Если окно браузера слишком узкое и по бокам от карточки нет места */
+@media (max-width: 1360px) {
+    .artist-side-bubble,
+    .artist-side-bubble.bubble-right,
+    .artist-side-bubble.bubble-left {
+        position: static;
+        width: auto;
+        margin: 8px 0 12px;
+        box-shadow: 3px 3px 0 #00eaff;
     }
 
-    .artist-comment {
-        text-align: left;
-        width: 100%;
+    .artist-side-bubble::before,
+    .artist-side-bubble::after {
+        display: none;
     }
 }
