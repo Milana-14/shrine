@@ -1051,7 +1051,7 @@ body {
 .artist-side-bubble {
     position: absolute;
     top: 4px;
-    width: 210px;
+    width: 240px;
     padding: 10px 12px;
     background: #141018;
     border: 2px solid #ff4d9d;
@@ -1097,7 +1097,7 @@ body {
 .artist-side-bubble.bubble-left {
     right: calc(100% + 16px);
     left: auto;
-    box-shadow: -4px 4px 0 #00eaff;
+    box-shadow: -2px 2px 0 #00eaff;
 }
 
 .artist-side-bubble.bubble-left::before {
