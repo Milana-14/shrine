@@ -1,7 +1,3 @@
 python -m spotdl --bitrate disable --threads 4 --output "D:/Desktop/shrine/music/{artist}/{album} ({year})/{track-number}. {title}" 
 
-
-
-
-
-Haywire, H2O, Sheer Terror и Bulldoze
+powershell -ExecutionPolicy Bypass -File "build-music-json.ps1"

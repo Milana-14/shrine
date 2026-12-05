@@ -1496,6 +1496,10 @@
                                               "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/Muse/Absolution%20(2003)/09.%20Blackout.mp3"
                                           },
                                           {
+                                              "title":  "10. Butterflies \u0026 Hurricanes",
+                                              "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/Muse/Absolution%20(2003)/10.%20Butterflies%20%26%20Hurricanes.mp3"
+                                          },
+                                          {
                                               "title":  "11. The Small Print",
                                               "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/Muse/Absolution%20(2003)/11.%20The%20Small%20Print.mp3"
                                           },
@@ -1720,6 +1724,10 @@
                                               "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/Muse/The%202nd%20Law%20(2012)/02.%20Madness.mp3"
                                           },
                                           {
+                                              "title":  "03. Panic Station",
+                                              "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/Muse/The%202nd%20Law%20(2012)/03.%20Panic%20Station.mp3"
+                                          },
+                                          {
                                               "title":  "04. Prelude",
                                               "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/Muse/The%202nd%20Law%20(2012)/04.%20Prelude.mp3"
                                           },
@@ -1796,6 +1804,10 @@
                                               "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/Muse/The%20Resistance%20(2009)/06.%20Unnatural%20Selection.mp3"
                                           },
                                           {
+                                              "title":  "07. MK Ultra",
+                                              "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/Muse/The%20Resistance%20(2009)/07.%20MK%20Ultra.mp3"
+                                          },
+                                          {
                                               "title":  "08. I Belong to You (+Mon Coeur S\u0027Ouvre a Ta Voix)",
                                               "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/Muse/The%20Resistance%20(2009)/08.%20I%20Belong%20to%20You%20(%2BMon%20Coeur%20S\u0027Ouvre%20a%20Ta%20Voix).mp3"
                                           },
@@ -1869,7 +1881,7 @@
     {
         "artist":  "My Chemical Romance",
         "image":  null,
-        "comment":  "Their music is just full of emotions that leave indelible mark in my heart. But you know what? They are so mainstream now that I subconsciously have trouble expressing my listening experience as freely and unabashedly as I do (for example) with Aiden. It\u0027s like the feeling that despite everything we\u0027ve been through together, they still don\u0027t quite belong to me. I am complaining about their popularity, but actually I am the one who came when they were already popular. But I will still try my best: Their earlier works are closer to me emotionally and conceptually. Gee\u0027s vocals on Bullets make me want to choke in his vocal cords. In this album they feel genuine fr. I like sincere art. They hid their 5th album because they were soo uncompromisingly sincere that it was too much for their mainstream audience (this was not the main reason, but I want to live in my own perfect world, maybe I am too delusional). This is the album that emotionally belongs to me.",
+        "comment":  "Their music is so emotionally charged that it leaves an indelible mark on my heart. But you know what? They are so mainstream now that I subconsciously have trouble expressing my listening experience as freely and unabashedly as I do (for example) with Aiden. It\u0027s like the feeling that despite everything we\u0027ve been through together, they still don\u0027t quite belong to me. I am complaining about their popularity, but actually I am the one who came when they were already popular, haha. But I will still try my best: Their rawer, unpolished works are closer to me emotionally and conceptually. \n I Brought You My Bullets You Brought Me Your Love: Gee\u0027s vocals on Bullets make me want to choke in his vocal cords. On this album they feel genuinely raw, especially in \u0027Honey, This Mirror Isn\u0027t Big Enough for the Two of Us\u0027, \u0027Our Lady of Sorrows\u0027, \u0027Early Sunsets over Monroeville\u0027 and \u0027Demolition Lovers\u0027. \n The Paper Kingdom: I like sincere art, and The Paper Kingdom is the most sincere thing they have. It was never polished for an audience, never sold, never became anyone\u0027s wedding song, and that\u0027s exactly why it\u0027s one of the few albums that emotionally belong to me. One of the reasons they scrapped their 5th album was because Gee pulled out the deepest thoughts reflecting his inner world when he was at his lowest and maybe this was too much for him. This album immerses me in a separate world where the only thing that matters is the immaterial connection between close people and the undercurrent of being lost in a place you aren\u0027t really part of, yet somehow belong to. Throughout the album, you gradually surrender to the impossibility of returning. Overall it sounds calm and there are some parts that are lighthearted, but some parts are downright disturbing as hell. For some songs, I kind of feel like I\u0027m more in the boots of the children, not the parents. But \u0027Perfectly Well\u0027 is 100% the parents\u0027 sorrow. \u0027High hopes\u0027 is an exception, it feels like it was narrated by an outside observer who experiences some kind of dissapointment in life.",
         "albums":  [
                        {
                            "title":  "Danger Days - The True Lives of the Fabulous Killjoys (2010)",
@@ -2129,6 +2141,24 @@
                                           {
                                               "title":  "02. Tomorrow\u0027s Money",
                                               "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/My%20Chemical%20Romance/Number%20One%20(2012)/02.%20Tomorrow\u0027s%20Money.mp3"
+                                          }
+                                      ]
+                       },
+                       {
+                           "title":  "Number Three (2012)",
+                           "year":  2012,
+                           "genres":  [
+                                          "other"
+                                      ],
+                           "cover":  "music/My Chemical Romance/Number Three (2012)/cover.png",
+                           "tracks":  [
+                                          {
+                                              "title":  "01. The World Is Ugly",
+                                              "file":  "music/My Chemical Romance/Number Three (2012)/01. The World Is Ugly.mp3"
+                                          },
+                                          {
+                                              "title":  "02. The Light Behind Your Eyes",
+                                              "file":  "music/My Chemical Romance/Number Three (2012)/02. The Light Behind Your Eyes.mp3"
                                           }
                                       ]
                        },
@@ -2800,7 +2830,7 @@
     {
         "artist":  "Radiohead",
         "image":  null,
-        "comment":  "Everything I know and everything I wanted to be collapses and I wistfully and humility witness the end of the world. I would think that at the end of the day things should be like this.",
+        "comment":  "Everything I know and everything I wanted to be collapses and I wistfully and humbly witness the end of the world. I would think that at the end of the day things were always meant to be this way.",
         "albums":  [
                        {
                            "title":  "In Rainbows (2007)",
