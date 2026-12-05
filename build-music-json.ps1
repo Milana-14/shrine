@@ -2,7 +2,6 @@ $musicRoot = Join-Path (Get-Location) "music"
 $genresPath = Join-Path (Get-Location) "album-genres.json"
 $notesPath  = Join-Path (Get-Location) "artist-notes.json"
 
-# Сопоставление локальных папок CDN и их ссылок
 $cdnRoots = @(
     @{ LocalDir = "D:\Desktop\shrine-audio-1"; BaseUrl = "https://shrine-audio-1.milanaulejfan.workers.dev" },
     @{ LocalDir = "D:\Desktop\shrine-audio-2"; BaseUrl = "https://shrine-audio-2.milanaulejfan.workers.dev" },
