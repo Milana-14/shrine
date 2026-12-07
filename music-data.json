@@ -249,6 +249,71 @@
                    ]
     },
     {
+        "artist":  "Bullet For My Valentine",
+        "image":  null,
+        "comment":  "",
+        "albums":  [
+                       {
+                           "title":  "The Poison (2005)",
+                           "year":  2005,
+                           "genres":  [
+                                          "other"
+                                      ],
+                           "cover":  "music/Bullet For My Valentine/The Poison (2005)/cover.png",
+                           "tracks":  [
+                                          {
+                                              "title":  "01. Intro (feat. Apocalyptica)",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/01.%20Intro%20(feat.%20Apocalyptica).mp3"
+                                          },
+                                          {
+                                              "title":  "02. Her Voice Resides",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/02.%20Her%20Voice%20Resides.mp3"
+                                          },
+                                          {
+                                              "title":  "03. 4 Words (To Choke Upon)",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/03.%204%20Words%20(To%20Choke%20Upon).mp3"
+                                          },
+                                          {
+                                              "title":  "04. Tears Don\u0027t Fall",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/04.%20Tears%20Don\u0027t%20Fall.mp3"
+                                          },
+                                          {
+                                              "title":  "06. Hit The Floor",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/06.%20Hit%20The%20Floor.mp3"
+                                          },
+                                          {
+                                              "title":  "07. All These Things I Hate (Revolve Around Me)",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/07.%20All%20These%20Things%20I%20Hate%20(Revolve%20Around%20Me).mp3"
+                                          },
+                                          {
+                                              "title":  "08. Hand Of Blood",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/08.%20Hand%20Of%20Blood.mp3"
+                                          },
+                                          {
+                                              "title":  "09. Room 409",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/09.%20Room%20409.mp3"
+                                          },
+                                          {
+                                              "title":  "10. The Poison",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/10.%20The%20Poison.mp3"
+                                          },
+                                          {
+                                              "title":  "11. 10 Years Today",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/11.%2010%20Years%20Today.mp3"
+                                          },
+                                          {
+                                              "title":  "12. Cries In Vain",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/12.%20Cries%20In%20Vain.mp3"
+                                          },
+                                          {
+                                              "title":  "13. The End",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Bullet%20For%20My%20Valentine/The%20Poison%20(2005)/13.%20The%20End.mp3"
+                                          }
+                                      ]
+                       }
+                   ]
+    },
+    {
         "artist":  "C418",
         "image":  null,
         "comment":  "",
@@ -3376,6 +3441,71 @@
                                           {
                                               "title":  "14. Solway Firth",
                                               "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Slipknot/We%20Are%20Not%20Your%20Kind%20(2019)/14.%20Solway%20Firth.mp3"
+                                          }
+                                      ]
+                       }
+                   ]
+    },
+    {
+        "artist":  "Sonic Youth",
+        "image":  null,
+        "comment":  "",
+        "albums":  [
+                       {
+                           "title":  "The Eternal (2009)",
+                           "year":  2009,
+                           "genres":  [
+                                          "other"
+                                      ],
+                           "cover":  "music/Sonic Youth/The Eternal (2009)/cover.png",
+                           "tracks":  [
+                                          {
+                                              "title":  "01. Sacred Trickster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/01.%20Sacred%20Trickster.mp3"
+                                          },
+                                          {
+                                              "title":  "02. Anti-Orgasm",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/02.%20Anti-Orgasm.mp3"
+                                          },
+                                          {
+                                              "title":  "03. Leaky Lifeboat (for Gregory Corso)",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/03.%20Leaky%20Lifeboat%20(for%20Gregory%20Corso).mp3"
+                                          },
+                                          {
+                                              "title":  "04. Antenna",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/04.%20Antenna.mp3"
+                                          },
+                                          {
+                                              "title":  "05. What We Know",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/05.%20What%20We%20Know.mp3"
+                                          },
+                                          {
+                                              "title":  "06. Calming The Snake",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/06.%20Calming%20The%20Snake.mp3"
+                                          },
+                                          {
+                                              "title":  "07. Poison Arrow",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/07.%20Poison%20Arrow.mp3"
+                                          },
+                                          {
+                                              "title":  "08. Malibu Gas Station",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/08.%20Malibu%20Gas%20Station.mp3"
+                                          },
+                                          {
+                                              "title":  "09. Thunderclap For Bobby Pyn",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/09.%20Thunderclap%20For%20Bobby%20Pyn.mp3"
+                                          },
+                                          {
+                                              "title":  "10. No Way",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/10.%20No%20Way.mp3"
+                                          },
+                                          {
+                                              "title":  "11. Walkin Blue",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/11.%20Walkin%20Blue.mp3"
+                                          },
+                                          {
+                                              "title":  "12. Massage The History",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/The%20Eternal%20(2009)/12.%20Massage%20The%20History.mp3"
                                           }
                                       ]
                        }
