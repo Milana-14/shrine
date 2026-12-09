@@ -514,7 +514,7 @@ marquee {
 .floating-sticker_14 {
     position: absolute;
     top: 680px;
-    left: 10px;
+    left: 20px;
     width: 270px;
     z-index: 100;
     pointer-events: auto;
@@ -552,6 +552,42 @@ marquee {
     top: 920px;
     left: 30px;
     width: 200px;
+    z-index: 100;
+    pointer-events: auto;
+}
+
+.floating-sticker_19 {
+    position: absolute;
+    top: 1040px;
+    right: 20px;
+    width: 250px;
+    z-index: 100;
+    pointer-events: auto;
+}
+
+.floating-sticker_20 {
+    position: absolute;
+    top: 1280px;
+    left: -20px;
+    width: 400px;
+    z-index: 100;
+    pointer-events: auto;
+}
+
+.floating-sticker_21 {
+    position: absolute;
+    top: 1220px;
+    right: 30px;
+    width: 320px;
+    z-index: 100;
+    pointer-events: auto;
+}
+
+.floating-sticker_100 {
+    position: absolute;
+    top: 1300px;
+    right: 140px;
+    width: 160px;
     z-index: 100;
     pointer-events: auto;
 }

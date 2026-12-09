@@ -21,11 +21,17 @@ const GENRE_TO_MOVEMENTS = {
     'hard rock': ['Rock'],
     'indie rock': ['Rock'],
     'art rock': ['Rock', 'Alternative / Experimental'],
+    'noise rock': ['Rock', 'Alternative / Experimental'],
     'garage rock': ['Rock'],
     'glam rock': ['Rock'],
     'stoner rock': ['Rock'],
     'britpop': ['Rock', 'Pop'],
     'post-britpop': ['Rock', 'Pop'],
+    'folk rock': ['Rock'],
+    'grunge': ['Rock', 'Alternative / Experimental'],
+    'russian rock': ['Rock'],
+    'j-rock': ['Rock'],
+    'shoegaze': ['Rock', 'Alternative / Experimental'],
 
     // Punk
     'punk rock': ['Punk'],
@@ -33,8 +39,14 @@ const GENRE_TO_MOVEMENTS = {
     'post-hardcore': ['Punk'],
     'pop punk': ['Punk'],
     'screamo': ['Punk', 'Emo / Gothic'],
+    'horror punk': ['Punk', 'Emo / Gothic'],
+    'hardcore': ['Punk'],
+    'hardcore punk': ['Punk'],
+    'electronicore': ['Punk', 'Electronic'],
 
     // Metal
+    'metalcore': ['Metal', 'Punk'],
+    'melodic metalcore': ['Metal', 'Punk'],
     'nu-metal': ['Metal'],
     'alternative metal': ['Metal'],
     'heavy metal': ['Metal'],
@@ -54,12 +66,12 @@ const GENRE_TO_MOVEMENTS = {
     // Electronic
     'electronic': ['Electronic'],
     'electronic rock': ['Electronic', 'Rock'],
-    'electronicore': ['Electronic', 'Punk'],
     'dubstep': ['Electronic'],
     'drum and bass': ['Electronic'],
     'synth-pop': ['Electronic', 'Pop'],
     'uk garage': ['Electronic'],
     'jersey club': ['Electronic'],
+    'ambient': ['Electronic'],
 
     // Pop
     'pop': ['Pop'],
@@ -70,6 +82,7 @@ const GENRE_TO_MOVEMENTS = {
     'psychedelic pop': ['Pop', 'Alternative / Experimental'],
     'power pop': ['Pop'],
     'jangle pop': ['Pop'],
+    'k-pop': ['Pop'],
 
     // Alternative / Experimental
     'neo-psychedelia': ['Alternative / Experimental'],
@@ -84,13 +97,7 @@ const GENRE_TO_MOVEMENTS = {
     'r&b': ['Other'],
     'blues': ['Other'],
     'funk': ['Other'],
-    'ambient': ['Other'],
-    'folk rock': ['Other'],
     'new wave': ['Other'],
-    'grunge': ['Other'],
-    'russian rock': ['Other'],
-    'k-pop': ['Other'],
-    'j-rock': ['Other'],
     'video game music': ['Other'],
     'other': ['Other']
 };

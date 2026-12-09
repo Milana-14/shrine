@@ -139,7 +139,10 @@
                            "title":  "Nightmare Anatomy (2005)",
                            "year":  2005,
                            "genres":  [
-                                          "other"
+                                          "post-hardcore",
+                                          "screamo",
+                                          "horror punk",
+                                          "emo"
                                       ],
                            "cover":  "music/Aiden/Nightmare Anatomy (2005)/cover.png",
                            "tracks":  [
@@ -257,7 +260,9 @@
                            "title":  "The Poison (2005)",
                            "year":  2005,
                            "genres":  [
-                                          "other"
+                                          "metalcore",
+                                          "melodic metalcore",
+                                          "heavy metal"
                                       ],
                            "cover":  "music/Bullet For My Valentine/The Poison (2005)/cover.png",
                            "tracks":  [
@@ -722,6 +727,101 @@
                    ]
     },
     {
+        "artist":  "Frank Iero",
+        "image":  null,
+        "comment":  "",
+        "albums":  [
+                       {
+                           "title":  "Heaven is a Place, This is a Place (2021)",
+                           "year":  2021,
+                           "genres":  [
+                                          "post-hardcore",
+                                          "punk rock",
+                                          "emo"
+                                      ],
+                           "cover":  "music/Frank Iero/Heaven is a Place, This is a Place (2021)/cover.png",
+                           "tracks":  [
+                                          {
+                                              "title":  "01. Violence",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/Heaven%20is%20a%20Place%2C%20This%20is%20a%20Place%20(2021)/01.%20Violence.mp3"
+                                          },
+                                          {
+                                              "title":  "02. Sewerwolf",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/Heaven%20is%20a%20Place%2C%20This%20is%20a%20Place%20(2021)/02.%20Sewerwolf.mp3"
+                                          },
+                                          {
+                                              "title":  "03. Losing My Religion",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/Heaven%20is%20a%20Place%2C%20This%20is%20a%20Place%20(2021)/03.%20Losing%20My%20Religion.mp3"
+                                          },
+                                          {
+                                              "title":  "04. Record Ender",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/Heaven%20is%20a%20Place%2C%20This%20is%20a%20Place%20(2021)/04.%20Record%20Ender.mp3"
+                                          }
+                                      ]
+                       },
+                       {
+                           "title":  "parachutes (2016)",
+                           "year":  2016,
+                           "genres":  [
+                                          "post-hardcore",
+                                          "punk rock",
+                                          "emo"
+                                      ],
+                           "cover":  "music/Frank Iero/parachutes (2016)/cover.png",
+                           "tracks":  [
+                                          {
+                                              "title":  "01. World Destroyer",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/01.%20World%20Destroyer.mp3"
+                                          },
+                                          {
+                                              "title":  "02. Veins! Veins!! Veins!!!",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/02.%20Veins!%20Veins!!%20Veins!!!.mp3"
+                                          },
+                                          {
+                                              "title":  "03. I\u0027m A Mess",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/03.%20I\u0027m%20A%20Mess.mp3"
+                                          },
+                                          {
+                                              "title":  "04. They Wanted Darkness…",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/04.%20They%20Wanted%20Darkness%E2%80%A6.mp3"
+                                          },
+                                          {
+                                              "title":  "05. I\u0027ll Let You Down",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/05.%20I\u0027ll%20Let%20You%20Down.mp3"
+                                          },
+                                          {
+                                              "title":  "06. Remedy",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/06.%20Remedy.mp3"
+                                          },
+                                          {
+                                              "title":  "07. Dear Percocet, I Don\u0027t Think We Should See Each Other Anymore.",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/07.%20Dear%20Percocet%2C%20I%20Don\u0027t%20Think%20We%20Should%20See%20Each%20Other%20Anymore..mp3"
+                                          },
+                                          {
+                                              "title":  "08. Miss Me",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/08.%20Miss%20Me.mp3"
+                                          },
+                                          {
+                                              "title":  "09. Oceans",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/09.%20Oceans.mp3"
+                                          },
+                                          {
+                                              "title":  "10. The Resurrectionist, or An Existential Crisis in C#",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/10.%20The%20Resurrectionist%2C%20or%20An%20Existential%20Crisis%20in%20C%23.mp3"
+                                          },
+                                          {
+                                              "title":  "11. Viva Indifference",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/11.%20Viva%20Indifference.mp3"
+                                          },
+                                          {
+                                              "title":  "12. 9-6-15",
+                                              "file":  "https://shrine-audio-1.milanaulejfan.workers.dev/Frank%20Iero/parachutes%20(2016)/12.%209-6-15.mp3"
+                                          }
+                                      ]
+                       }
+                   ]
+    },
+    {
         "artist":  "Ghost Brigade",
         "image":  null,
         "comment":  "How did they even manage to combine such crushing heaviness with such pure and melancholic emotions? I hate that they disbanded.",
@@ -913,7 +1013,8 @@
                            "genres":  [
                                           "alternative rock",
                                           "folk rock",
-                                          "indie rock"
+                                          "indie rock",
+                                          "art rock"
                                       ],
                            "cover":  "music/Jeff Buckley/Grace (1994)/cover.png",
                            "tracks":  [
@@ -1895,7 +1996,9 @@
                            "year":  2026,
                            "genres":  [
                                           "alternative rock",
-                                          "space rock"
+                                          "space rock",
+                                          "progressive rock",
+                                          "art rock"
                                       ],
                            "cover":  "music/Muse/The Wow! Signal (2026)/cover.png",
                            "tracks":  [
@@ -2213,17 +2316,18 @@
                            "title":  "Number Three (2012)",
                            "year":  2012,
                            "genres":  [
-                                          "other"
+                                          "alternative rock",
+                                          "punk rock"
                                       ],
                            "cover":  "music/My Chemical Romance/Number Three (2012)/cover.png",
                            "tracks":  [
                                           {
                                               "title":  "01. The World Is Ugly",
-                                              "file":  "music/My Chemical Romance/Number Three (2012)/01. The World Is Ugly.mp3"
+                                              "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/My%20Chemical%20Romance/Number%20Three%20(2012)/01.%20The%20World%20Is%20Ugly.mp3"
                                           },
                                           {
                                               "title":  "02. The Light Behind Your Eyes",
-                                              "file":  "music/My Chemical Romance/Number Three (2012)/02. The Light Behind Your Eyes.mp3"
+                                              "file":  "https://shrine-audio-2.milanaulejfan.workers.dev/My%20Chemical%20Romance/Number%20Three%20(2012)/02.%20The%20Light%20Behind%20Your%20Eyes.mp3"
                                           }
                                       ]
                        },
@@ -2735,7 +2839,8 @@
                            "title":  "Pool Scum (2026)",
                            "year":  2026,
                            "genres":  [
-                                          "other"
+                                          "hardcore",
+                                          "hardcore punk"
                                       ],
                            "cover":  "music/Pool Scum/Pool Scum (2026)/cover.png",
                            "tracks":  [
@@ -3449,13 +3554,79 @@
     {
         "artist":  "Sonic Youth",
         "image":  null,
-        "comment":  "They sound like some perverted American country pornography, but I actually like their off-kilter vocals and guitars. Their attitude feels provocative and raunchy. And I don’t just mean sexual raunchiness, though there’s some of that too on a few songs from The Eternal (Anti-Orgasm, Massage The History and Calming The Snake). I also love how they balance out the calmer sections of their songs with that raw freakiness and shameless freakiness. I discovered them thanks to Frank Iero. He is fr a freak, not Frank.",
+        "comment":  "They sound like some perverted American country pornography, but I actually like their off-kilter vocals and guitars. Their attitude feels provocative and raunchy. And I don’t just mean sexual raunchiness, though there’s some of that too on a few songs from The Eternal (Anti-Orgasm, Massage The History and Calming The Snake). I also love how they balance out the calmer sections of their songs with that raw and shameless freakiness. I discovered them thanks to Frank Iero. He is fr a freak, not Frank.",
         "albums":  [
+                       {
+                           "title":  "Rather Ripped (2006)",
+                           "year":  2006,
+                           "genres":  [
+                                          "alternative rock",
+                                          "indie rock"
+                                      ],
+                           "cover":  "music/Sonic Youth/Rather Ripped (2006)/cover.png",
+                           "tracks":  [
+                                          {
+                                              "title":  "01. Reena",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/01.%20Reena.mp3"
+                                          },
+                                          {
+                                              "title":  "02. Incinerate",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/02.%20Incinerate.mp3"
+                                          },
+                                          {
+                                              "title":  "03. Do You Believe In Rapture",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/03.%20Do%20You%20Believe%20In%20Rapture.mp3"
+                                          },
+                                          {
+                                              "title":  "04. Sleepin\u0027 Around",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/04.%20Sleepin\u0027%20Around.mp3"
+                                          },
+                                          {
+                                              "title":  "05. What A Waste",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/05.%20What%20A%20Waste.mp3"
+                                          },
+                                          {
+                                              "title":  "06. Jams Runs Free",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/06.%20Jams%20Runs%20Free.mp3"
+                                          },
+                                          {
+                                              "title":  "07. Rats",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/07.%20Rats.mp3"
+                                          },
+                                          {
+                                              "title":  "08. Turquoise Boy",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/08.%20Turquoise%20Boy.mp3"
+                                          },
+                                          {
+                                              "title":  "09. Lights Out",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/09.%20Lights%20Out.mp3"
+                                          },
+                                          {
+                                              "title":  "10. The Neutral",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/10.%20The%20Neutral.mp3"
+                                          },
+                                          {
+                                              "title":  "11. Pink Steam",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/11.%20Pink%20Steam.mp3"
+                                          },
+                                          {
+                                              "title":  "12. Or",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/12.%20Or.mp3"
+                                          },
+                                          {
+                                              "title":  "13. Helen Lundeberg",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/Sonic%20Youth/Rather%20Ripped%20(2006)/13.%20Helen%20Lundeberg.mp3"
+                                          }
+                                      ]
+                       },
                        {
                            "title":  "The Eternal (2009)",
                            "year":  2009,
                            "genres":  [
-                                          "other"
+                                          "alternative rock",
+                                          "indie rock",
+                                          "noise rock",
+                                          "experimental rock"
                                       ],
                            "cover":  "music/Sonic Youth/The Eternal (2009)/cover.png",
                            "tracks":  [
@@ -3980,6 +4151,74 @@
                                           {
                                               "title":  "14. Sienna",
                                               "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Mar%C3%ADas/Submarine%20(2024)/14.%20Sienna.mp3"
+                                          }
+                                      ]
+                       }
+                   ]
+    },
+    {
+        "artist":  "The Smashing Pumpkins",
+        "image":  null,
+        "comment":  "",
+        "albums":  [
+                       {
+                           "title":  "Siamese Dream (Deluxe Edition) (1993)",
+                           "year":  1993,
+                           "genres":  [
+                                          "alternative rock",
+                                          "grunge",
+                                          "shoegaze",
+                                          "dream pop"
+                                      ],
+                           "cover":  "music/The Smashing Pumpkins/Siamese Dream (Deluxe Edition) (1993)/cover.png",
+                           "tracks":  [
+                                          {
+                                              "title":  "01. Cherub Rock - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/01.%20Cherub%20Rock%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "02. Quiet - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/02.%20Quiet%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "03. STP - Rehearsal Demo",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/03.%20STP%20-%20Rehearsal%20Demo.mp3"
+                                          },
+                                          {
+                                              "title":  "03. Today - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/03.%20Today%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "04. Hummer - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/04.%20Hummer%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "05. Rocket - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/05.%20Rocket%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "06. Disarm - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/06.%20Disarm%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "07. Soma - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/07.%20Soma%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "08. Geek U.S.A. - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/08.%20Geek%20U.S.A.%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "09. Mayonaise - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/09.%20Mayonaise%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "10. Spaceboy - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/10.%20Spaceboy%20-%202011%20Remaster.mp3"
+                                          },
+                                          {
+                                              "title":  "12. Sweet Sweet - 2011 Remaster",
+                                              "file":  "https://shrine-audio-3.milanaulejfan.workers.dev/The%20Smashing%20Pumpkins/Siamese%20Dream%20(Deluxe%20Edition)%20(1993)/12.%20Sweet%20Sweet%20-%202011%20Remaster.mp3"
                                           }
                                       ]
                        }
