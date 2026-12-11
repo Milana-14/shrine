@@ -592,6 +592,15 @@ marquee {
     pointer-events: auto;
 }
 
+.floating-sticker_101 {
+    position: absolute;
+    top: 2100px;
+    left: 140px;
+    width: 160px;
+    z-index: 100;
+    pointer-events: auto;
+}
+
 .site-footer {
     text-align: center;
     padding: 10px;
