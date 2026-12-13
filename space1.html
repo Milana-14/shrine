@@ -3,27 +3,59 @@
 <head>
     <link rel="stylesheet" href="css/space1.css">
     <meta charset="UTF-8">
-    <title>Space 1</title>
+    <title>Dissociation</title>
 </head>
 <body>
 
-<div class="horizontal-layout">
+<script>
+    const images = [
+        { src: "images/space1/1.png", weight: 8, minTime: 350, maxTime: 1100 },
+        { src: "images/space1/2.png", weight: 2, minTime: 100, maxTime: 650 },
+        { src: "images/space1/3.png", weight: 2, minTime: 100, maxTime: 650 },
+        { src: "images/space1/4.png", weight: 2, minTime: 100, maxTime: 650 },
+        { src: "images/space1/5.png", weight: 2, minTime: 100, maxTime: 650 },
+        { src: "images/space1/6.png", weight: 1, minTime: 80, maxTime: 500 }
+    ];
 
-    <p class="punk-text">Im into this rn</p>
+    images.forEach(item => {
+        const img = new Image();
+        img.src = item.src;
+    });
 
-    <aside class="punk-scroll-column">
-        <div id="music-container">
-            <p class="punk-empty">Loading...</p>
-        </div>
-    </aside>
+    let currentIndex = 0;
 
-    <div class="collage-layer">
-        <a href="https://www.youtube.com/watch?v=jfj3DErGqs0" target="_blank" rel="noopener noreferrer">
-            <img src="images/pool/man.png" alt="" class="collage-item pool-link item-6">
-        </a>
-        <img src="images/pool/man1.jpg" alt="" class="collage-item item-7">
-    </div>
-</div>
+    function pickNextIndex() {
+        const pool = [];
+        images.forEach((item, index) => {
+            if (index !== currentIndex) {
+                for (let i = 0; i < item.weight; i++) {
+                    pool.push(index);
+                }
+            }
+        });
+        return pool[Math.floor(Math.random() * pool.length)];
+    }
+
+    function randomBetween(min, max) {
+        return Math.floor(Math.random() * (max - min + 1)) + min;
+    }
+
+    function changeBackground() {
+        currentIndex = pickNextIndex();
+        const chosen = images[currentIndex];
+
+        document.body.style.backgroundImage = `url("${chosen.src}")`;
+
+        let duration = randomBetween(chosen.minTime, chosen.maxTime);
+        if (currentIndex !== 0 && Math.random() < 0.15) {
+            duration = randomBetween(700, 1300);
+        }
+
+        setTimeout(changeBackground, duration);
+    }
+
+    setTimeout(changeBackground, randomBetween(450, 1000));
+</script>
 
 </body>
 </html>
