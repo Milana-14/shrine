@@ -1,12 +1,88 @@
 html, body {
     margin: 0;
     padding: 0;
-    min-height: 100%;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #000;
 }
 
-body {
-    background-image: url("../images/space1/1.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+.scene {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.scene img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    user-select: none;
+    pointer-events: none;
+}
+
+/* Общий класс для всех кликабельных зон */
+.hotspot {
+    position: absolute;
+    cursor: pointer;
+    /* Раскомментируйте для проверки границ зон: */
+    /* background: rgba(255, 0, 0, 0.3); */
+}
+
+/* Координаты дома на space1.html */
+.house-zone {
+    left: 52.5%;
+    top: 40.5%;
+    width: 31.5%;
+    height: 21.5%;
+}
+
+/* Координаты двери слева (кухня) на space1_hall.html */
+.kitchen-zone {
+    left: 0%;
+    top: 13%;
+    width: 6.5%;
+    height: 67%;
+}
+
+/* Координаты двери спереди (комната) на space1_hall.html */
+.room-zone {
+    left: 65.5%;
+    top: 19%;
+    width: 17%;
+    height: 55%;
+}
+
+/* Всплывающая подсказка */
+.tooltip {
+    position: fixed;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #0000aa;
+    padding: 4px 10px;
+    border: 1px solid #ffffff;
+    z-index: 10;
+    white-space: nowrap;
+}
+
+/* Координаты магнитофона и дисков (розовая зона) на space1_room.html */
+.music-zone {
+    left: 44%;
+    top: 42%;
+    width: 21.5%;
+    height: 38%;
+}
+
+/* Координаты дневника на столе (желтая зона) на space1_room.html */
+.journal-zone {
+    left: 14.5%;
+    top: 44%;
+    width: 23%;
+    height: 11%;
 }

@@ -1,4 +1,4 @@
-﻿const ALLOWED_ARTISTS = ['pool scum', 'aiden', 'my chemical romance'];
+﻿const ALLOWED_ARTISTS = ['pool scum', 'aiden'];
 let poolMusicData = [];
 
 function formatTime(seconds) {
@@ -102,7 +102,7 @@ function renderPoolMusic() {
     container.innerHTML = '';
 
     if (!poolMusicData.length) {
-        container.innerHTML = '<p class="punk-empty">// NO TRACKS FOR POOL SCUM / AIDEN / MCR FOUND //</p>';
+        container.innerHTML = '<p class="punk-empty">// NO TRACKS FOR POOL SCUM / AIDEN FOUND //</p>';
         return;
     }
 

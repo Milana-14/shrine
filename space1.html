@@ -7,6 +7,14 @@
 </head>
 <body>
 
+<div class="scene">
+    <img id="bg-image" src="images/space1/1.png" alt="">
+    <a href="space1_hall.html" class="hotspot house-zone" data-tooltip="Go home"></a>
+</div>
+
+<div id="tooltip" class="tooltip"></div>
+
+<script src="js/space1.js"></script>
 <script>
     const images = [
         { src: "images/space1/1.png", weight: 8, minTime: 350, maxTime: 1100 },
@@ -44,7 +52,7 @@
         currentIndex = pickNextIndex();
         const chosen = images[currentIndex];
 
-        document.body.style.backgroundImage = `url("${chosen.src}")`;
+        bgImage.src = chosen.src;
 
         let duration = randomBetween(chosen.minTime, chosen.maxTime);
         if (currentIndex !== 0 && Math.random() < 0.15) {
